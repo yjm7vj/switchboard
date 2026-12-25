@@ -5,6 +5,18 @@ Switchboard is a chat app with one prompt box and two kinds of AI behind it. It 
 - **[Jev](https://docs.typesafe.ai/)**, a decision model from TypeSafe AI. It can't write text, but it answers yes/no and rating questions quickly and very cheaply, with a confidence level.
 - **A generative LLM**, called through the Anthropic API. It writes prose, code and explanations, and takes over whenever Jev is unsure.
 
+## Benefits
+
+- **Lower cost for simple questions.** Confident yes/no and rating answers never reach the LLM. At the prices set in the app, Jev's input tokens cost about 1% of the LLM's, and there is no written answer to pay for.
+- **Smaller bills for long documents.** For targeted questions, only the relevant sections of a long attachment go to the LLM.
+- **Visible confidence.** Quick answers show how sure Jev is. When it isn't sure enough, the LLM answers instead.
+- **An explanation when you want one.** "Explain why" on any decision card gets a full written answer from the LLM.
+- **No model picking.** There is one prompt box, and routing is automatic.
+- **Keeps working without Jev.** If Jev is down or has no key, the LLM answers everything.
+- **Savings you can see.** The app shows tokens used per answer and estimated net savings for the session, after Jev's cost.
+
+Savings depend on your mix of prompts and are estimates. See [Known limits](#known-limits).
+
 ## How it works
 
 ```text

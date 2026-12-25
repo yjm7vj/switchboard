@@ -5,7 +5,7 @@ export class LlmConfigError extends Error {}
 
 // Must stay byte-for-byte identical across requests so the provider can cache it.
 // Anything that varies belongs in the user message.
-const SYSTEM_PROMPT = `You are HybridDev, a helpful assistant for questions, writing and code.
+const SYSTEM_PROMPT = `You are Switchboard, a helpful assistant for questions, writing and code.
 
 Answer the user's request directly, then add only the detail that helps. Use Markdown when structure makes the answer easier to read, and put code in fenced blocks with a language tag.
 

@@ -135,7 +135,7 @@ export function Chat() {
   return (
     <div className="app">
       <header>
-        <h1>HybridDev</h1>
+        <h1>Switchboard</h1>
         <SavingsToast totals={totals} />
       </header>
 

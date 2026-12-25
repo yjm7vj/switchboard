@@ -1,6 +1,6 @@
-# HybridDev
+# Switchboard
 
-HybridDev is a chat app with one prompt box and two kinds of AI behind it. It sends each request to the cheapest one that can handle it:
+Switchboard is a chat app with one prompt box and two kinds of AI behind it. It sends each request to the cheapest one that can handle it:
 
 - **[Jev](https://docs.typesafe.ai/)**, a decision model from TypeSafe AI. It can't write text, but it answers yes/no and rating questions quickly and very cheaply, with a confidence level.
 - **A generative LLM**, called through the Anthropic API. It writes prose, code and explanations, and takes over whenever Jev is unsure.
@@ -170,7 +170,7 @@ Update the prices whenever you change a model.
 
 ## Privacy
 
-Prompts and attached text are sent to TypeSafe AI, Anthropic or both, depending on the route. HybridDev doesn't store them. Its request log contains only routes, token counts and estimated savings.
+Prompts and attached text are sent to TypeSafe AI, Anthropic or both, depending on the route. Switchboard doesn't store them. Its request log contains only routes, token counts and estimated savings.
 
 ## Before you deploy
 
